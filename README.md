@@ -6,7 +6,7 @@ Assignment 1: 73%
 
 Assignment 2: 69%
 
-Assignment 3: 96&
+Assignment 3: 96%
 
 Final project: 80 - 100%?
 
